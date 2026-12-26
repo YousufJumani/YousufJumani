@@ -24,8 +24,10 @@ A local-first React/TypeScript workspace for comparing aggregate model results a
 
 ## Open-source contributions
 
-**Five merged, AI-assisted upstream PRs**
+**Seven merged, AI-assisted upstream PRs**
 
+- [Archy #2049](https://github.com/hslee16/Archy/pull/2049) — added regression coverage for misleading module-move explanations across Python, CLI and MCP; 6,474 local tests passed.
+- [IaCSecBench #124](https://github.com/mchittineni/iacsecbench/pull/124) — preserved scanner exit status and handled Python paths with spaces; the maintainer independently validated the fix and all 140 tests passed.
 - [Archy #2041](https://github.com/hslee16/Archy/pull/2041) — corrected CI shell failure propagation; a controlled mutation demonstrated the fix, with 6,279 local tests passing.
 - [Foreman #189](https://github.com/PedValme/foreman/pull/189) — unified Python interpreter selection in the OpenCode adapter and added regression coverage; 1,793 local tests passed.
 - [Haqdaar #14](https://github.com/waazy-w/haqdaar/pull/14) — improved React choice accessibility and added regression tests; 227 local tests passed.
