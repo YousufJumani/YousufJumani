@@ -4,6 +4,14 @@
 
 I build full-stack applications and explore applied AI, with an interest in dependable software and reproducible research. I'm open to junior software engineering, AI automation, research assistantships and remote collaboration.
 
+## Featured project · CohortLens
+
+[**CohortLens — research experiment evaluation dashboard**](https://github.com/YousufJumani/CohortLens)
+
+<a href="https://github.com/YousufJumani/CohortLens"><img src="https://raw.githubusercontent.com/YousufJumani/CohortLens/main/docs/dashboard.png" width="560" alt="CohortLens experiment comparison dashboard with synthetic cohort data" /></a>
+
+A local-first React/TypeScript workspace for comparing aggregate model results across cohorts, displaying supplied confidence intervals, and exporting reproducible reports. Includes a dependency-free Python metrics CLI plus automated unit and browser tests. The demo dataset is explicitly synthetic.
+
 ## Selected work
 
 | Project | What it demonstrates |
