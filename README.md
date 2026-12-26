@@ -25,6 +25,7 @@ A local-first React/TypeScript workspace for comparing aggregate model results a
 ## Open-source contributions
 
 - **Merged:** [Haqdaar #14](https://github.com/waazy-w/haqdaar/pull/14) — improved React choice accessibility and added regression tests; 227 tests passed.
+- **Merged:** [Portal App #133](https://github.com/haseeb786-code/portal-app/pull/133) — fixed a Python rubric-extraction fallback so blank attachments preserve the assignment description; included regression tests, and 120 local tests passed.
 - **Under review:** [FastAgentic #99](https://github.com/neul-labs/fastagentic/pull/99) — corrected protocol API examples and changelog; [PatchProof #73](https://github.com/JayadityaVetsa/PatchProof/pull/73) — documented reliable report handling; [NiBabel #1705](https://github.com/nipy/nibabel/pull/1705) — safer integer mask handling guidance.
 
 The PRs disclose AI assistance and their actual verification scope. Open requests are not merged contributions.
