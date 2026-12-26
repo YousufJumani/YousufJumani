@@ -1,16 +1,27 @@
-## Hi there 👋
+# Yousaf Nasurullah
 
-<!--
-**YousufJumani/YousufJumani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Final-year Computer Science student · NED University, Karachi, Pakistan**
 
-Here are some ideas to get you started:
+I build full-stack applications and explore applied AI, with an interest in dependable software and reproducible research. I'm open to junior software engineering, AI automation, research assistantships and remote collaboration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+| Project | What it demonstrates |
+| --- | --- |
+| [Product Analytics Dashboard](https://github.com/YousufJumani/Product-Analytics-Dasboard) | Next.js, TypeScript, Prisma/PostgreSQL, SaaS analytics and API integrations |
+| [RAG Customer Support Chatbot](https://github.com/YousufJumani/RAG-Chatbot) | Node.js, Express, document retrieval and multi-tenant authentication |
+| [ClassCompass](https://github.com/YousufJumani/ClassCompass) | React Native, Expo, attendance planning and CGPA tools |
+| [View Composition & AUROC](https://github.com/YousufJumani/view-mix-auroc) | Open analysis code, figures and aggregate results for chest X-ray model evaluation |
+| [Smart Resume Tailor + ATS Preview](https://github.com/YousufJumani/Smart-Resume-Tailor-ATS-Preview) | JavaScript, job-description matching and interactive résumé analysis |
+
+## Research
+
+My final-year project investigates cross-dataset generalization for chest X-ray cardiomegaly classification using DenseNet-121 and Grad-CAM. See my [research supplement release](https://github.com/YousufJumani/view-mix-auroc/releases/tag/v1.0.0), which shares reproducible analysis code and aggregate results rather than a peer-reviewed publication or clinical product.
+
+## Tools & interests
+
+- **Development:** TypeScript, JavaScript, Python, C++, React, Next.js, Node.js, SQL
+- **Delivery:** Git, Docker Compose, REST APIs, Playwright
+- **Research:** Reliable machine learning, medical imaging, cross-dataset generalization, explainability
+
+I'm especially interested in teams where I can learn from experienced engineers while contributing to real-world products and research.
