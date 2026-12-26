@@ -24,9 +24,15 @@ A local-first React/TypeScript workspace for comparing aggregate model results a
 
 ## Open-source contributions
 
-- **Merged:** [Haqdaar #14](https://github.com/waazy-w/haqdaar/pull/14) — improved React choice accessibility and added regression tests; 227 tests passed.
-- **Merged:** [Portal App #133](https://github.com/haseeb786-code/portal-app/pull/133) — fixed a Python rubric-extraction fallback so blank attachments preserve the assignment description; included regression tests, and 120 local tests passed.
-- **Under review:** [FastAgentic #99](https://github.com/neul-labs/fastagentic/pull/99) — corrected protocol API examples and changelog; [PatchProof #73](https://github.com/JayadityaVetsa/PatchProof/pull/73) — documented reliable report handling; [NiBabel #1705](https://github.com/nipy/nibabel/pull/1705) — safer integer mask handling guidance.
+**Five merged, AI-assisted upstream PRs**
+
+- [Archy #2041](https://github.com/hslee16/Archy/pull/2041) — corrected CI shell failure propagation; a controlled mutation demonstrated the fix, with 6,279 local tests passing.
+- [Foreman #189](https://github.com/PedValme/foreman/pull/189) — unified Python interpreter selection in the OpenCode adapter and added regression coverage; 1,793 local tests passed.
+- [Haqdaar #14](https://github.com/waazy-w/haqdaar/pull/14) — improved React choice accessibility and added regression tests; 227 local tests passed.
+- [Portal App #133](https://github.com/haseeb786-code/portal-app/pull/133) — corrected a Python rubric-extraction fallback for blank attachments, with regression tests; 120 local tests passed.
+- [PatchProof #73](https://github.com/JayadityaVetsa/PatchProof/pull/73) — documented reliable CI report handling on nonzero exits; the maintainer independently validated the Windows examples.
+
+**Under review:** [FastAgentic #99](https://github.com/neul-labs/fastagentic/pull/99) — corrected protocol API examples and changelog; [NiBabel #1705](https://github.com/nipy/nibabel/pull/1705) — safer integer mask handling guidance.
 
 The PRs disclose AI assistance and their actual verification scope. Open requests are not merged contributions.
 
