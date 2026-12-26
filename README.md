@@ -22,6 +22,13 @@ A local-first React/TypeScript workspace for comparing aggregate model results a
 | [View Composition & AUROC](https://github.com/YousufJumani/view-mix-auroc) | Open analysis code, figures and aggregate results for chest X-ray model evaluation |
 | [Smart Resume Tailor + ATS Preview](https://github.com/YousufJumani/Smart-Resume-Tailor-ATS-Preview) | JavaScript, job-description matching and interactive résumé analysis |
 
+## Open-source contributions
+
+- **Merged:** [Haqdaar #14](https://github.com/waazy-w/haqdaar/pull/14) — improved React choice accessibility and added regression tests; 227 tests passed.
+- **Under review:** [FastAgentic #99](https://github.com/neul-labs/fastagentic/pull/99) — corrected protocol API examples and changelog; [PatchProof #73](https://github.com/JayadityaVetsa/PatchProof/pull/73) — documented reliable report handling; [NiBabel #1705](https://github.com/nipy/nibabel/pull/1705) — safer integer mask handling guidance.
+
+The PRs disclose AI assistance and their actual verification scope. Open requests are not merged contributions.
+
 ## Research
 
 My final-year project investigates cross-dataset generalization for chest X-ray cardiomegaly classification using DenseNet-121 and Grad-CAM. See my [research supplement release](https://github.com/YousufJumani/view-mix-auroc/releases/tag/v1.0.0), which shares reproducible analysis code and aggregate results rather than a peer-reviewed publication or clinical product.
