@@ -24,8 +24,9 @@ A local-first React/TypeScript workspace for comparing aggregate model results a
 
 ## Open-source contributions
 
-**Seven merged, AI-assisted upstream PRs**
+**Eight merged, AI-assisted upstream PRs**
 
+- [Archy #2052](https://github.com/hslee16/Archy/pull/2052) — validates git-backed history requests before repository scanning, preserving existing error behavior; 6,498 local tests passed and all three CodeScene gates passed.
 - [Archy #2049](https://github.com/hslee16/Archy/pull/2049) — added regression coverage for misleading module-move explanations across Python, CLI and MCP; 6,474 local tests passed.
 - [IaCSecBench #124](https://github.com/mchittineni/iacsecbench/pull/124) — preserved scanner exit status and handled Python paths with spaces; the maintainer independently validated the fix and all 140 tests passed.
 - [Archy #2041](https://github.com/hslee16/Archy/pull/2041) — corrected CI shell failure propagation; a controlled mutation demonstrated the fix, with 6,279 local tests passing.
