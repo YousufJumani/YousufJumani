@@ -24,7 +24,10 @@ A local-first React/TypeScript workspace for comparing aggregate model results a
 
 ## Open-source contributions
 
-**Ten merged, AI-assisted upstream PRs**
+**Twelve merged, AI-assisted upstream PRs**
+
+- [Loadcap #67](https://github.com/Ibrahem-al/loadcap/pull/67) — exposed validated queue positions for waiting jobs in the MCP `list_jobs` response; all 10 MCP tests passed.
+- [Loadcap #66](https://github.com/Ibrahem-al/loadcap/pull/66) — rejects an explicit empty `awake --` command before starting a hold; four focused regressions passed.
 
 - [Archy #2061](https://github.com/hslee16/Archy/pull/2061) — distinguishes empty scans from clean rankings in CLI and MCP results; 6,401 local tests passed, plus 2,581 tests in the alternate MCP SDK suite.
 
