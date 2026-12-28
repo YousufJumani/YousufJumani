@@ -24,7 +24,12 @@ A local-first React/TypeScript workspace for comparing aggregate model results a
 
 ## Open-source contributions
 
-**Thirty-one merged, AI-assisted upstream PRs**
+**Thirty-five merged, AI-assisted upstream PRs**
+
+- [Portal App #183](https://github.com/haseeb786-code/portal-app/pull/183) — rejects non-positive and non-finite sessional totals; 180 tests passed on each of Python 3.11 and 3.12.
+- [Arabic Money JS #7](https://github.com/mohmad-dev/arabic-money-js/pull/7) — supports precise three-decimal Gulf currencies, including signed rounding and qualified minor-unit parsing; 60 tests, typecheck and builds passed.
+- [SetupDoctor #31](https://github.com/DoneitP1/SetupDoctor/pull/31) — reports legacy Poetry Python version constraints; final conflict-resolved branch passed 57 tests on each of Python 3.12 and 3.13.
+- [Compkeeper #28](https://github.com/James-Liebel/compkeeper/pull/28) — tested UTC competition resets across different display time zones; 207 tests passed.
 
 - [Vint #90](https://github.com/NycolazSec/vint/pull/90) and [#107](https://github.com/NycolazSec/vint/pull/107) — added sourced HTTP 413 and connection-reset error cards, with 66 and 131 focused tests respectively.
 - [IaCSecBench #128](https://github.com/mchittineni/iacsecbench/pull/128) — corrected dependency manifest monitoring; 149 tests passed.
