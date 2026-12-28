@@ -24,7 +24,10 @@ A local-first React/TypeScript workspace for comparing aggregate model results a
 
 ## Open-source contributions
 
-**Thirty-five merged, AI-assisted upstream PRs**
+**Thirty-seven merged, AI-assisted upstream PRs**
+
+- [Resume Intelligence #7](https://github.com/notcoderhuman/resume-intelligence/pull/7) — corrected README setup paths using a fresh clone; 126 unit tests and an isolated HTTP startup check passed.
+- [Disk #38](https://github.com/shootercheng/disk/pull/38) — fixed invalid CLI exit status and English/Chinese mode guidance; 25 Go tests and subtests plus both CLI builds passed.
 
 - [Portal App #183](https://github.com/haseeb786-code/portal-app/pull/183) — rejects non-positive and non-finite sessional totals; 180 tests passed on each of Python 3.11 and 3.12.
 - [Arabic Money JS #7](https://github.com/mohmad-dev/arabic-money-js/pull/7) — supports precise three-decimal Gulf currencies, including signed rounding and qualified minor-unit parsing; 60 tests, typecheck and builds passed.
