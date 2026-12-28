@@ -24,8 +24,11 @@ A local-first React/TypeScript workspace for comparing aggregate model results a
 
 ## Open-source contributions
 
-**Seventeen merged, AI-assisted upstream PRs**
+**Twenty merged, AI-assisted upstream PRs**
 
+- [Antics #43](https://github.com/sumithprabhu/antics/pull/43) — handled empty prop lists in daisy and gravity-spill rendering; eight Chromium regression tests, typecheck and build passed.
+- [Manga Translator #101](https://github.com/altsun/manga-translator/pull/101) — documented editor shortcuts in English and Vietnamese; all 346 tests and formal checks passed.
+- [SSOT Registry #80](https://github.com/groupsum/ssot-registry/pull/80) — fixed multiline CLI table cells; focused CLI tests and 570 full-suite tests passed, with five environment-specific cases passing isolated reruns.
 - [Distill #129](https://github.com/modelpath-dev/Distill/pull/129) — repaired Markdown code-fence extraction for Python checks; 753 tests passed.
 - [Compkeeper #22](https://github.com/James-Liebel/compkeeper/pull/22) — documented competition status and pending scores using the actual demo; 198 tests passed.
 - [Haqdaar #54](https://github.com/sattiku/haqdaar/pull/54) — corrected duplicate questionnaire failure announcements and addressed maintainer-requested mobile error placement; 309 app and 15 rule tests passed.
