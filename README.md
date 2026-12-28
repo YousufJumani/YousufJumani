@@ -24,7 +24,10 @@ A local-first React/TypeScript workspace for comparing aggregate model results a
 
 ## Open-source contributions
 
-**Twelve merged, AI-assisted upstream PRs**
+**Fourteen merged, AI-assisted upstream PRs**
+
+- [MCP Report Card #10](https://github.com/Anjan50/mcp-report-card/pull/10) — checks nested input-field descriptions and reports missing descriptions with precise paths; all 88 tests and builds passed.
+- [Loadcap #76](https://github.com/Ibrahem-al/loadcap/pull/76) — reports incomplete data-folder removal rather than false success; 21 focused tests and isolated CLI checks passed.
 
 - [Loadcap #67](https://github.com/Ibrahem-al/loadcap/pull/67) — exposed validated queue positions for waiting jobs in the MCP `list_jobs` response; all 10 MCP tests passed.
 - [Loadcap #66](https://github.com/Ibrahem-al/loadcap/pull/66) — rejects an explicit empty `awake --` command before starting a hold; four focused regressions passed.
