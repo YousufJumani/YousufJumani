@@ -24,8 +24,10 @@ A local-first React/TypeScript workspace for comparing aggregate model results a
 
 ## Open-source contributions
 
-**Fourteen merged, AI-assisted upstream PRs**
+**Sixteen merged, AI-assisted upstream PRs**
 
+- [Compkeeper #22](https://github.com/James-Liebel/compkeeper/pull/22) — documented competition status and pending scores using the actual demo; 198 tests passed.
+- [Haqdaar #54](https://github.com/sattiku/haqdaar/pull/54) — corrected duplicate questionnaire failure announcements and addressed maintainer-requested mobile error placement; 309 app and 15 rule tests passed.
 - [MCP Report Card #10](https://github.com/Anjan50/mcp-report-card/pull/10) — checks nested input-field descriptions and reports missing descriptions with precise paths; all 88 tests and builds passed.
 - [Loadcap #76](https://github.com/Ibrahem-al/loadcap/pull/76) — reports incomplete data-folder removal rather than false success; 21 focused tests and isolated CLI checks passed.
 
