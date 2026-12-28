@@ -24,8 +24,16 @@ A local-first React/TypeScript workspace for comparing aggregate model results a
 
 ## Open-source contributions
 
-**Twenty-two merged, AI-assisted upstream PRs**
+**Thirty-one merged, AI-assisted upstream PRs**
 
+- [Vint #90](https://github.com/NycolazSec/vint/pull/90) and [#107](https://github.com/NycolazSec/vint/pull/107) — added sourced HTTP 413 and connection-reset error cards, with 66 and 131 focused tests respectively.
+- [IaCSecBench #128](https://github.com/mchittineni/iacsecbench/pull/128) — corrected dependency manifest monitoring; 149 tests passed.
+- [Green but Wrong #9](https://github.com/vahiidl/green-but-wrong/pull/9) — tested a NumPy weighted-quantile regression; maintainer independently confirmed the old and repaired versions.
+- [Lebanon Data #66](https://github.com/tarekhatib/lebanon-data/pull/66) — exported 1,035 locality records to CSV and GeoJSON; maintainer independently verified the exports.
+- [GameVault #250](https://github.com/Aaqibhafeezkhan/GameVault/pull/250) — replaced biased memory-card shuffle with Fisher–Yates; 26 focused tests passed; separate Hard-mode catalogue work remains upstream.
+- [DBLP Explorer #117](https://github.com/aliomar139/dblp-explorer/pull/117) — returned top venue topics from existing aggregates; 108 backend and 67 dashboard tests passed.
+- [PR History Collector #5](https://github.com/the-peretz/PR-History-Collector/pull/5) — documented evidence behind an offline demo rule; 844 tests passed.
+- [Cold Session Resume #8](https://github.com/tonydzi/cold-session-resume/pull/8) — showed cosine similarity in semantic search results; 57 tests passed.
 - [Hornwall #6](https://github.com/sadiq2697/hornwall/pull/6) — added three regressions for popup and redirect scriptlets; all 70 tests passed.
 - [SSOT Registry #82](https://github.com/groupsum/ssot-registry/pull/82) — completed documentation of all 26 actual CLI commands; targeted contract checks passed.
 - [Antics #43](https://github.com/sumithprabhu/antics/pull/43) — handled empty prop lists in daisy and gravity-spill rendering; eight Chromium regression tests, typecheck and build passed.
