@@ -24,7 +24,9 @@ A local-first React/TypeScript workspace for comparing aggregate model results a
 
 ## Open-source contributions
 
-**Nine merged, AI-assisted upstream PRs**
+**Ten merged, AI-assisted upstream PRs**
+
+- [Archy #2061](https://github.com/hslee16/Archy/pull/2061) — distinguishes empty scans from clean rankings in CLI and MCP results; 6,401 local tests passed, plus 2,581 tests in the alternate MCP SDK suite.
 
 - [IaCSecBench #126](https://github.com/mchittineni/iacsecbench/pull/126) — corrected undefined-rate reporting and staged analysis output; 148 local tests passed, and the maintainer independently verified the regenerated results.
 - [Archy #2052](https://github.com/hslee16/Archy/pull/2052) — validates git-backed history requests before repository scanning, preserving existing error behavior; 6,498 local tests passed and all three CodeScene gates passed.
