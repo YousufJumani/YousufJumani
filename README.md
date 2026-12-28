@@ -24,7 +24,13 @@ A local-first React/TypeScript workspace for comparing aggregate model results a
 
 ## Open-source contributions
 
-**Thirty-nine merged, AI-assisted upstream PRs**
+**Forty-four merged, AI-assisted upstream PRs**
+
+- [Murmur #10](https://github.com/PranavDharanipathy/Murmur/pull/10) — improved truncated model-file diagnostics and added synthetic damaged-file checks; 265 workspace tests passed, five ignored.
+- [DCheck #30](https://github.com/Bihandu-De-Silva/DCheck/pull/30) — added a synthetic SQLite seed example and safe overwrite behavior; 134 tests and CLI checks passed.
+- [Benchplot #16](https://github.com/MarkCNathan/benchplot/pull/16) — added opt-in decimal-comma imports while preserving existing data on invalid input; 35 tests and offline browser checks passed.
+- [MeshPilot #10](https://github.com/maisamakife1-ai/obj-preflight/pull/10) — shows original and actual preview triangle counts; 36 tests and desktop/mobile Chromium checks passed.
+- [EvalForge #34](https://github.com/aat19-06/EvalForge/pull/34) — bounds oversized JSONL record reads while recovering subsequent valid records; all 235 tests passed on three Python versions.
 
 - [DBLP Explorer #191](https://github.com/aliomar139/dblp-explorer/pull/191) — made expandable list controls expose state and contextual labels; 227 tests and actual desktop/mobile browser accessibility checks passed.
 - [Spectra Report #64](https://github.com/surkuar/spectra-report/pull/64) — shows flaky run counts with the actual sample size, retaining numeric rates; 54 tests and two offline report browser checks passed.
