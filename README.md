@@ -24,8 +24,10 @@ A local-first React/TypeScript workspace for comparing aggregate model results a
 
 ## Open-source contributions
 
-**Twenty merged, AI-assisted upstream PRs**
+**Twenty-two merged, AI-assisted upstream PRs**
 
+- [Hornwall #6](https://github.com/sadiq2697/hornwall/pull/6) — added three regressions for popup and redirect scriptlets; all 70 tests passed.
+- [SSOT Registry #82](https://github.com/groupsum/ssot-registry/pull/82) — completed documentation of all 26 actual CLI commands; targeted contract checks passed.
 - [Antics #43](https://github.com/sumithprabhu/antics/pull/43) — handled empty prop lists in daisy and gravity-spill rendering; eight Chromium regression tests, typecheck and build passed.
 - [Manga Translator #101](https://github.com/altsun/manga-translator/pull/101) — documented editor shortcuts in English and Vietnamese; all 346 tests and formal checks passed.
 - [SSOT Registry #80](https://github.com/groupsum/ssot-registry/pull/80) — fixed multiline CLI table cells; focused CLI tests and 570 full-suite tests passed, with five environment-specific cases passing isolated reruns.
