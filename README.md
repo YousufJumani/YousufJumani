@@ -24,7 +24,10 @@ A local-first React/TypeScript workspace for comparing aggregate model results a
 
 ## Open-source contributions
 
-**Thirty-seven merged, AI-assisted upstream PRs**
+**Thirty-nine merged, AI-assisted upstream PRs**
+
+- [DBLP Explorer #191](https://github.com/aliomar139/dblp-explorer/pull/191) — made expandable list controls expose state and contextual labels; 227 tests and actual desktop/mobile browser accessibility checks passed.
+- [Spectra Report #64](https://github.com/surkuar/spectra-report/pull/64) — shows flaky run counts with the actual sample size, retaining numeric rates; 54 tests and two offline report browser checks passed.
 
 - [Resume Intelligence #7](https://github.com/notcoderhuman/resume-intelligence/pull/7) — corrected README setup paths using a fresh clone; 126 unit tests and an isolated HTTP startup check passed.
 - [Disk #38](https://github.com/shootercheng/disk/pull/38) — fixed invalid CLI exit status and English/Chinese mode guidance; 25 Go tests and subtests plus both CLI builds passed.
