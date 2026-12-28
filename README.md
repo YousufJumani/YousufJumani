@@ -24,8 +24,9 @@ A local-first React/TypeScript workspace for comparing aggregate model results a
 
 ## Open-source contributions
 
-**Sixteen merged, AI-assisted upstream PRs**
+**Seventeen merged, AI-assisted upstream PRs**
 
+- [Distill #129](https://github.com/modelpath-dev/Distill/pull/129) — repaired Markdown code-fence extraction for Python checks; 753 tests passed.
 - [Compkeeper #22](https://github.com/James-Liebel/compkeeper/pull/22) — documented competition status and pending scores using the actual demo; 198 tests passed.
 - [Haqdaar #54](https://github.com/sattiku/haqdaar/pull/54) — corrected duplicate questionnaire failure announcements and addressed maintainer-requested mobile error placement; 309 app and 15 rule tests passed.
 - [MCP Report Card #10](https://github.com/Anjan50/mcp-report-card/pull/10) — checks nested input-field descriptions and reports missing descriptions with precise paths; all 88 tests and builds passed.
