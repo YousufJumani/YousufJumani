@@ -24,7 +24,7 @@ A local-first React/TypeScript workspace for comparing aggregate model results a
 
 ## Open-source contributions
 
-**Seventy-five merged, AI-assisted upstream PRs**
+**Seventy-six merged, AI-assisted upstream PRs**
 
 - [Murmur #10](https://github.com/PranavDharanipathy/Murmur/pull/10) — improved truncated model-file diagnostics and added synthetic damaged-file checks; 265 workspace tests passed, five ignored.
 - [DCheck #30](https://github.com/Bihandu-De-Silva/DCheck/pull/30) — added a synthetic SQLite seed example and safe overwrite behavior; 134 tests and CLI checks passed.
