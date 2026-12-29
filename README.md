@@ -24,7 +24,7 @@ A local-first React/TypeScript workspace for comparing aggregate model results a
 
 ## Open-source contributions
 
-**Fifty-eight merged, AI-assisted upstream PRs**
+**Fifty-nine merged, AI-assisted upstream PRs**
 
 - [Murmur #10](https://github.com/PranavDharanipathy/Murmur/pull/10) — improved truncated model-file diagnostics and added synthetic damaged-file checks; 265 workspace tests passed, five ignored.
 - [DCheck #30](https://github.com/Bihandu-De-Silva/DCheck/pull/30) — added a synthetic SQLite seed example and safe overwrite behavior; 134 tests and CLI checks passed.
@@ -54,6 +54,7 @@ A local-first React/TypeScript workspace for comparing aggregate model results a
 - [Hornwall #6](https://github.com/sadiq2697/hornwall/pull/6) — added three regressions for popup and redirect scriptlets; all 70 tests passed.
 - [SSOT Registry #82](https://github.com/groupsum/ssot-registry/pull/82) — completed documentation of all 26 actual CLI commands; targeted contract checks passed.
 - [Antics #43](https://github.com/sumithprabhu/antics/pull/43) — handled empty prop lists in daisy and gravity-spill rendering; eight Chromium regression tests, typecheck and build passed.
+- [Manga Translator #107](https://github.com/altsun/manga-translator/pull/107) — added Greek and Cyrillic uppercase regression coverage; all 347 tests and hosted Linux/Windows CI passed.
 - [Manga Translator #101](https://github.com/altsun/manga-translator/pull/101) — documented editor shortcuts in English and Vietnamese; all 346 tests and formal checks passed.
 - [SSOT Registry #80](https://github.com/groupsum/ssot-registry/pull/80) — fixed multiline CLI table cells; focused CLI tests and 570 full-suite tests passed, with five environment-specific cases passing isolated reruns.
 - [Distill #129](https://github.com/modelpath-dev/Distill/pull/129) — repaired Markdown code-fence extraction for Python checks; 753 tests passed.
